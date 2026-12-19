@@ -1,7 +1,7 @@
 {
- "version": 31,
- "url": "https://raw.githubusercontent.com/mint1man67-oss/cat-updates/main/cat-desktop-v31.zip",
- "notes": "v31: she always comes back. The updater proves the new version really started (it has to write its log within 90 seconds), records exactly what it ran, and if that copy does not stay up it puts the old one back, starts it, and says on screen that the update failed and why. A leftover lock from the old process can no longer make the new cat think a twin is running and quit.",
- "size": 14833802,
- "sha256": "33878e74b409f0b883d97d8a871e0d8a41a1572b264d7c1ed567c18ceb009d33"
+ "version": 32,
+ "url": "https://raw.githubusercontent.com/mint1man67-oss/cat-updates/main/cat-desktop-v32.zip",
+ "notes": "v32: a new update system. Two copies of the program live side by side and an update only ever lands in the empty one - the copy you are using is never touched. A small launcher starts whichever copy is live, and only trusts a new one after it proves it started (a heartbeat within 90 seconds); if it does not, the old copy is started again and you are told why on screen. Your settings now live in one shared userdata folder outside both copies, so an update cannot lose them.",
+ "size": 14838427,
+ "sha256": "aeda2ce4853a787fa4fc2ee9300662fb01283bbca63b1426da3b7a6bb630de0f"
 }
