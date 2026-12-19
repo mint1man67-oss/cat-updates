@@ -1,7 +1,7 @@
 {
  "version": 24,
  "url": "https://raw.githubusercontent.com/mint1man67-oss/cat-updates/main/cat-desktop-v24.zip",
- "notes": "v24: she can stand on top of your windows and desktop icons, walk along them, and drop down when she reaches the edge. New switch in Settings: 'Stand on windows'.",
- "size": 14818966,
- "sha256": "bbcac5b4774076131d355600942556a1e1ad62190a6f866f277d85ab8e0176a5"
+ "notes": "v24: she can stand on top of your windows and desktop icons, walk along them, and drop down when she reaches the edge. New switch in Settings: 'Stand on windows'. Also: the update check no longer gets stuck on an old cached version.json.",
+ "size": 14819161,
+ "sha256": "ba280ecd732e344f8a2117b718bf6ba456abb99f9adca12fb53273c157f76f19"
 }
