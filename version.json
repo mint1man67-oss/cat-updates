@@ -1,7 +1,7 @@
 {
- "version": 32,
- "url": "https://raw.githubusercontent.com/mint1man67-oss/cat-updates/main/cat-desktop-v32.zip",
- "notes": "v32: a new update system. Two copies of the program live side by side and an update only ever lands in the empty one - the copy you are using is never touched. A small launcher starts whichever copy is live, and only trusts a new one after it proves it started (a heartbeat within 90 seconds); if it does not, the old copy is started again and you are told why on screen. Your settings now live in one shared userdata folder outside both copies, so an update cannot lose them.",
- "size": 14838427,
- "sha256": "aeda2ce4853a787fa4fc2ee9300662fb01283bbca63b1426da3b7a6bb630de0f"
+ "version": 33,
+ "url": "https://raw.githubusercontent.com/mint1man67-oss/cat-updates/main/cat-desktop-v33.zip",
+ "notes": "v33: a real frightened animation (5 frames) when something startles her, drawn from her own poses. Plus everything from v32: the new A/B updater that can never overwrite the running copy.",
+ "size": 15262327,
+ "sha256": "9f91f3c07f3b6c0b9cf5fc0ce3870997378955f65cbfce42938581e4bf0629b1"
 }
