@@ -1,7 +1,7 @@
 {
- "version": 30,
- "url": "https://raw.githubusercontent.com/mint1man67-oss/cat-updates/main/cat-desktop-v30.zip",
- "notes": "v30: no more hanging in the air. She no longer rides a window around - if the window under her closes, shrinks, slides away or goes fullscreen, she falls at once, asleep or awake, and lands on the next surface below her or on the floor. Her ground is checked three times a second.",
- "size": 14829984,
- "sha256": "c71d2d1ae6dce86233af636c0e90ceeda11ab3e5c7e9344c17bf49b0a7cb3f29"
+ "version": 31,
+ "url": "https://raw.githubusercontent.com/mint1man67-oss/cat-updates/main/cat-desktop-v31.zip",
+ "notes": "v31: she always comes back. The updater proves the new version really started (it has to write its log within 90 seconds), records exactly what it ran, and if that copy does not stay up it puts the old one back, starts it, and says on screen that the update failed and why. A leftover lock from the old process can no longer make the new cat think a twin is running and quit.",
+ "size": 14833802,
+ "sha256": "33878e74b409f0b883d97d8a871e0d8a41a1572b264d7c1ed567c18ceb009d33"
 }
