@@ -1,7 +1,7 @@
 {
- "version": 27,
- "url": "https://raw.githubusercontent.com/mint1man67-oss/cat-updates/main/cat-desktop-v27.zip",
- "notes": "v27: no more update loop - one automatic try per run, a failed version is never retried by itself, a second updater cannot start on top of the first, and a locked file is retried once. Also a complete uninstaller that stops the cat, removes the autostart entry and the shortcuts, keeps a copy of your settings, and deletes the folder.",
- "size": 14826313,
- "sha256": "c759dcc8f19fa665966a4e11bc987504a35be2bec39219ac4346fd0989fd8644"
+ "version": 28,
+ "url": "https://raw.githubusercontent.com/mint1man67-oss/cat-updates/main/cat-desktop-v28.zip",
+ "notes": "v28: she reacts to what happens around her. A window opening next to her, a sudden loud sound, the mouse rushing at her or a fullscreen app startles her - she jumps, a ! pops up, and a minute must pass before it can happen again. Stroke her head slowly with the mouse and she purrs; tap it and she grumbles. Also lighter on a weak PC: the desktop windows are read a few times a second instead of every frame.",
+ "size": 14829028,
+ "sha256": "5080ed8a379d5067b18f73eed4cbe921e33a7fc82803b2f0804bc6be839672c5"
 }
