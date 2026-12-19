@@ -1,7 +1,7 @@
 {
- "version": 29,
- "url": "https://raw.githubusercontent.com/mint1man67-oss/cat-updates/main/cat-desktop-v29.zip",
- "notes": "v29: you can see where you are. The right-click menu says which version you are on, turns into a green 'update available' line when there is a new one, and she says which version she is on after an update. About now shows the last check and the last update that landed. A feed that is behind us can no longer look like 'you are up to date'.",
- "size": 14829720,
- "sha256": "93688a1f47ec6e60c7eb84e48d6176c32655c6983bc3e70b6587424632e8a6ae"
+ "version": 30,
+ "url": "https://raw.githubusercontent.com/mint1man67-oss/cat-updates/main/cat-desktop-v30.zip",
+ "notes": "v30: no more hanging in the air. She no longer rides a window around - if the window under her closes, shrinks, slides away or goes fullscreen, she falls at once, asleep or awake, and lands on the next surface below her or on the floor. Her ground is checked three times a second.",
+ "size": 14829984,
+ "sha256": "c71d2d1ae6dce86233af636c0e90ceeda11ab3e5c7e9344c17bf49b0a7cb3f29"
 }
