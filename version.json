@@ -1,7 +1,7 @@
 {
- "version": 36,
- "url": "https://raw.githubusercontent.com/mint1man67-oss/cat-updates/main/cat-desktop-v36.zip",
- "notes": "v36: the slot start-up bug is fixed - a failed copy now says exactly why, one lock for the whole install, and the failed copy is killed before the old one starts. Updates are faster too: multiple sources, resume, and a delta download (6 files instead of 15 MB in the real v34->v36 run).",
- "size": 14920589,
- "sha256": "c1c365b8859f6d66a7d63f9dab7db9970737d77d1d569890e52f95bb7f964643"
+ "version": 37,
+ "url": "https://raw.githubusercontent.com/mint1man67-oss/cat-updates/main/cat-desktop-v37.zip",
+ "notes": "v37: a hands-on defect pass. Petting now holds her still, prayer times are worked out locally on a first run with no internet, closing no longer leaves Tcl errors, the in_cage sprite warning is gone, and a feed without a download address says so plainly.",
+ "size": 14922878,
+ "sha256": "a8d1e0aff740efc34fb05e60452ae4991121f5b3c7e07d22001e5416345c00a1"
 }
