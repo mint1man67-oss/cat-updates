@@ -1,7 +1,7 @@
 {
- "version": 35,
- "url": "https://raw.githubusercontent.com/mint1man67-oss/cat-updates/main/cat-desktop-v35.zip",
- "notes": "v35: updates download and stage in the background while the cat keeps running - no disappearing. A small bubble says it is ready, and it applies the next time you close her. Plus v34's clearer fright.",
- "size": 14915038,
- "sha256": "a70622c2bc92c4533f310a2b68c6333764913599bae3dfa247a1bbc460833666"
+ "version": 34,
+ "url": "https://raw.githubusercontent.com/mint1man67-oss/cat-updates/main/cat-desktop-v34.zip",
+ "notes": "v34: a fright that reads clearly - her own jump pose, a big pixel '!' over her head and a short shiver. v35 is held back while the slot start-up bug is fixed.",
+ "size": 14913993,
+ "sha256": "07f10c8b632e808d3c64d1de7b61e095cfb0900543eadd24d89440f79202dca8"
 }
