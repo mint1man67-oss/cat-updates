@@ -1,7 +1,7 @@
 {
- "version": 23,
- "url": "https://raw.githubusercontent.com/mint1man67-oss/cat-updates/main/cat-desktop-v23.zip",
- "notes": "v23: the cat can update herself (right click -> Check for updates). Also: mood with real reasons, and the bed/bowl/carrier come back by themselves if Windows loses them.",
- "size": 14889034,
- "sha256": "0a39896aa15e943d6e0ad0de98a4e34946e2b57b129316f5bf4325662c4e4d9f"
+ "version": 24,
+ "url": "https://raw.githubusercontent.com/mint1man67-oss/cat-updates/main/cat-desktop-v24.zip",
+ "notes": "v24: she can stand on top of your windows and desktop icons, walk along them, and drop down when she reaches the edge. New switch in Settings: 'Stand on windows'.",
+ "size": 14818966,
+ "sha256": "bbcac5b4774076131d355600942556a1e1ad62190a6f866f277d85ab8e0176a5"
 }
