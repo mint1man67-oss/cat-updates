@@ -1,7 +1,7 @@
 {
  "version": 39,
  "url": "https://raw.githubusercontent.com/mint1man67-oss/cat-updates/main/cat-desktop-v39.zip",
- "notes": "v39: one person, one cat. If another install is found, one dialog names both copies with their versions and folders and lets you choose - never a silent second install, and nothing is ever deleted.",
- "size": 14929315,
- "sha256": "85c50b1a890cc386c77d0380f74e3dce1ca57e1792a96080438dd1c114db053b"
+ "notes": "v39: one person, one cat - if another install is found, one dialog names both copies with versions and folders, nothing is deleted. The installer now has a clean-install option that runs the same cleanup as cleanup_cat.bat.",
+ "size": 14933346,
+ "sha256": "97f19d10b61e9e8886fbf619dd526495c4a54d3da6ab6df4109130f8ea691dfd"
 }
