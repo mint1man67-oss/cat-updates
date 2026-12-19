@@ -1,7 +1,7 @@
 {
- "version": 37,
- "url": "https://raw.githubusercontent.com/mint1man67-oss/cat-updates/main/cat-desktop-v37.zip",
- "notes": "v37: a hands-on defect pass. Petting now holds her still, prayer times are worked out locally on a first run with no internet, closing no longer leaves Tcl errors, the in_cage sprite warning is gone, and a feed without a download address says so plainly.",
- "size": 14922878,
- "sha256": "a8d1e0aff740efc34fb05e60452ae4991121f5b3c7e07d22001e5416345c00a1"
+ "version": 38,
+ "url": "https://raw.githubusercontent.com/mint1man67-oss/cat-updates/main/cat-desktop-v38.zip",
+ "notes": "v38: the updater now updates the launcher itself, so a failed start can finally be diagnosed on the machine where it happens - full stderr, exit code, missing-file check, an interpreter fallback, a python-version guard, and a one-click update report. The failure message now names the running version and its folder.",
+ "size": 14925408,
+ "sha256": "2d393f2dbbd10e2bd59044f5bd821857a9fe578dee998a92adb232e09d877b4a"
 }
