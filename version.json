@@ -1,7 +1,7 @@
 {
- "version": 25,
- "url": "https://raw.githubusercontent.com/mint1man67-oss/cat-updates/main/cat-desktop-v25.zip",
- "notes": "v25: the update check now reads the feed from GitHub's API (with a jsDelivr spare) so it never sees an old cached version.json again, and a stale download is retried from jsDelivr instead of failing. She also rides a window when you move it, and hops from one window top to another.",
- "size": 14820741,
- "sha256": "a0ef7a38fbe00aebf0387bb422952ddd63c2e7a72b369db2026d4d2152363b2d"
+ "version": 26,
+ "url": "https://raw.githubusercontent.com/mint1man67-oss/cat-updates/main/cat-desktop-v26.zip",
+ "notes": "v26: the update no longer flashes a black console window - it now runs fully hidden. If an update fails or takes too long, the cat tells you plainly instead of hanging, and she starts again by herself after installing.",
+ "size": 14822221,
+ "sha256": "5dff096ea0a3f7b77208098a567fd7ef156d147092f6b7041bc30d14e61b5662"
 }
