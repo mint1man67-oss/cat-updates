@@ -1,7 +1,7 @@
 {
- "version": 28,
- "url": "https://raw.githubusercontent.com/mint1man67-oss/cat-updates/main/cat-desktop-v28.zip",
- "notes": "v28: she reacts to what happens around her. A window opening next to her, a sudden loud sound, the mouse rushing at her or a fullscreen app startles her - she jumps, a ! pops up, and a minute must pass before it can happen again. Stroke her head slowly with the mouse and she purrs; tap it and she grumbles. Also lighter on a weak PC: the desktop windows are read a few times a second instead of every frame.",
- "size": 14829028,
- "sha256": "5080ed8a379d5067b18f73eed4cbe921e33a7fc82803b2f0804bc6be839672c5"
+ "version": 29,
+ "url": "https://raw.githubusercontent.com/mint1man67-oss/cat-updates/main/cat-desktop-v29.zip",
+ "notes": "v29: you can see where you are. The right-click menu says which version you are on, turns into a green 'update available' line when there is a new one, and she says which version she is on after an update. About now shows the last check and the last update that landed. A feed that is behind us can no longer look like 'you are up to date'.",
+ "size": 14829720,
+ "sha256": "93688a1f47ec6e60c7eb84e48d6176c32655c6983bc3e70b6587424632e8a6ae"
 }
