@@ -1,7 +1,7 @@
 {
- "version": 40,
- "url": "https://raw.githubusercontent.com/mint1man67-oss/cat-updates/main/cat-desktop-v40.zip",
- "notes": "v40: Arabic text with brackets around numbers or English file names now comes out with the brackets the right way round (update messages, errors). A hand on her head now stops the dance, and she starts again when the hand leaves if the song is still playing.",
- "size": 14934134,
- "sha256": "b4712fb5cc486659c40f71cfefdb294847b05b4cecf097bbf92daeaffb025b0b"
+ "version": 41,
+ "url": "https://raw.githubusercontent.com/mint1man67-oss/cat-updates/main/cat-desktop-v41.zip",
+ "notes": "v41: the backup the updater makes before touching anything could grow until the disk was full and the update hung, because the half-written zip was being copied into itself. Fixed: the file list is taken first. On the test machine the backup is 14.8 MB and the whole update takes under a second. Also carries v40: arabic brackets, and a hand on her head stops the dance.",
+ "size": 14934600,
+ "sha256": "a07d57eacf924593b2a8bcfe1a1dff1139d2b8b8a37e128cc52dc2faf89a35d2"
 }
