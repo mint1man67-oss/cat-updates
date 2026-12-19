@@ -1,7 +1,7 @@
 {
- "version": 33,
- "url": "https://raw.githubusercontent.com/mint1man67-oss/cat-updates/main/cat-desktop-v33.zip",
- "notes": "v33: a real frightened animation (5 frames) when something startles her, drawn from her own poses. Plus everything from v32: the new A/B updater that can never overwrite the running copy.",
- "size": 15262327,
- "sha256": "9f91f3c07f3b6c0b9cf5fc0ce3870997378955f65cbfce42938581e4bf0629b1"
+ "version": 32,
+ "url": "https://raw.githubusercontent.com/mint1man67-oss/cat-updates/main/cat-desktop-v32.zip",
+ "notes": "v32: a new A/B updater that can never overwrite the running copy, plus everything before it. (v33 is on hold until the frightened pose is approved.)",
+ "size": 14838427,
+ "sha256": "aeda2ce4853a787fa4fc2ee9300662fb01283bbca63b1426da3b7a6bb630de0f"
 }
