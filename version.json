@@ -1,7 +1,7 @@
 {
- "version": 39,
- "url": "https://raw.githubusercontent.com/mint1man67-oss/cat-updates/main/cat-desktop-v39b.zip",
- "notes": "v39: one person, one cat - if another install is found, one dialog names both copies with versions and folders, nothing is deleted. The installer now has a clean-install option that runs the same cleanup as cleanup_cat.bat.",
- "size": 14933346,
- "sha256": "97f19d10b61e9e8886fbf619dd526495c4a54d3da6ab6df4109130f8ea691dfd"
+ "version": 40,
+ "url": "https://raw.githubusercontent.com/mint1man67-oss/cat-updates/main/cat-desktop-v40.zip",
+ "notes": "v40: Arabic text with brackets around numbers or English file names now comes out with the brackets the right way round (update messages, errors). A hand on her head now stops the dance, and she starts again when the hand leaves if the song is still playing.",
+ "size": 14934134,
+ "sha256": "b4712fb5cc486659c40f71cfefdb294847b05b4cecf097bbf92daeaffb025b0b"
 }
