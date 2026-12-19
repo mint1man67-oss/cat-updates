@@ -1,7 +1,7 @@
 {
- "version": 26,
- "url": "https://raw.githubusercontent.com/mint1man67-oss/cat-updates/main/cat-desktop-v26.zip",
- "notes": "v26: the update no longer flashes a black console window - it now runs fully hidden. If an update fails or takes too long, the cat tells you plainly instead of hanging, and she starts again by herself after installing.",
- "size": 14822221,
- "sha256": "5dff096ea0a3f7b77208098a567fd7ef156d147092f6b7041bc30d14e61b5662"
+ "version": 27,
+ "url": "https://raw.githubusercontent.com/mint1man67-oss/cat-updates/main/cat-desktop-v27.zip",
+ "notes": "v27: no more update loop - one automatic try per run, a failed version is never retried by itself, a second updater cannot start on top of the first, and a locked file is retried once. Also a complete uninstaller that stops the cat, removes the autostart entry and the shortcuts, keeps a copy of your settings, and deletes the folder.",
+ "size": 14826313,
+ "sha256": "c759dcc8f19fa665966a4e11bc987504a35be2bec39219ac4346fd0989fd8644"
 }
