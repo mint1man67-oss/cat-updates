@@ -1,7 +1,7 @@
 {
-  "version": 41,
-  "url": "https://raw.githubusercontent.com/mint1man67-oss/cat-updates/main/cat-desktop-v41.zip",
-  "notes": "v41: the backup the updater makes before touching anything could grow until the disk was full and the update hung, because the half-written zip was being copied into itself. Fixed: the file list is taken first. On the test machine the backup is 14.8 MB and the whole update takes under a second. Also carries v40: arabic brackets, and a hand on her head stops the dance. ",
-  "size": 14934600,
-  "sha256": "a07d57eacf924593b2a8bcfe1a1dff1139d2b8b8a37e128cc52dc2faf89a35d2"
+  "version": 42,
+  "url": "https://github.com/mint1man67-oss/cat-updates/releases/download/v42/cat-desktop-v42.zip",
+  "notes": "v42: the build that ends tonight's start-up failures. The launcher no longer kills a copy that is alive but slow - it checks the heartbeat, the log and a visible window, and leaves a running process alone. The heartbeat is written before any window or dialog can block it, and no startup dialog is modal any more. The two-copies warning no longer fires on a single install, the tray icon's 64-bit callback overflow is fixed, and start_cat.bat, the autostart value and the desktop shortcut are all generated from one shared function - an update now repairs them in place. diagnose.bat is included. Also carries the white cat, hearts, rain, snow, the New Year scene and the Santa hat.",
+  "size": 15394529,
+  "sha256": "990f7ce06b20a5fbcf9e44246c527d64d643ca1996a2ba70df09f811c16dc352"
 }
