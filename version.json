@@ -1,7 +1,7 @@
 {
   "version": 41,
   "url": "https://raw.githubusercontent.com/mint1man67-oss/cat-updates/main/cat-desktop-v41.zip",
-  "notes": "v41: the backup the updater makes before touching anything could grow until the disk was full and the update hung, because the half-written zip was being copied into itself. Fixed: the file list is taken first. On the test machine the backup is 14.8 MB and the whole update takes under a second. Also carries v40: arabic brackets, and a hand on her head stops the dance.",
+  "notes": "v41: the backup the updater makes before touching anything could grow until the disk was full and the update hung, because the half-written zip was being copied into itself. Fixed: the file list is taken first. On the test machine the backup is 14.8 MB and the whole update takes under a second. Also carries v40: arabic brackets, and a hand on her head stops the dance. ",
   "size": 14934600,
   "sha256": "a07d57eacf924593b2a8bcfe1a1dff1139d2b8b8a37e128cc52dc2faf89a35d2"
 }
